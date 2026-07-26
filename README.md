@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/abubakrfaez"><img src="https://img.shields.io/badge/LinkedIn-Connect-1C4A63?style=flat-square&logo=linkedin&logoColor=EAF4F8&labelColor=06131B"></a>
   <a href="mailto:alghurazi.abubakr@outlook.com"><img src="https://img.shields.io/badge/Email-Reach%20out-1C4A63?style=flat-square&logo=maildotru&logoColor=EAF4F8&labelColor=06131B"></a>
-  <a href="./assets/Abubakr_Faez_CV.pdf"><img src="https://img.shields.io/badge/CV-Download-F0A62B?style=flat-square&logoColor=06131B&labelColor=06131B"></a>
+
   <img src="https://img.shields.io/badge/Birmingham,%20UK-1C4A63?style=flat-square&logo=googlemaps&logoColor=EAF4F8&labelColor=06131B">
   <img src="https://img.shields.io/badge/Right%20to%20work-UK,%20no%20sponsorship-1C4A63?style=flat-square&labelColor=06131B">
 </p>
