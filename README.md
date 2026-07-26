@@ -55,7 +55,13 @@ Waypoint guidance for a wind-driven vessel, running entirely on the vehicle with
 - Led the open-water trial programme to autonomous waypoint acquisition within **6.1 m against a 7.0 m requirement**
 
 `C++` `Arduino` `GPS` `IMU` `Sensor Fusion` `FSM`
+<br>
 
+**[Collaborative Cell Simulator](https://abubakrfaez.github.io/collaborative-cell-sim/)** · Interactive
+
+A browser simulation of the UR5e assembly cell I led at Aston, built to make speed and separation monitoring tangible. You play the operator: feed blanks to the conveyor while the robot runs its pick, assemble and outfeed sequence. Enter the reduced-speed zone and the robot slows; enter the protective stop zone and it halts, as ISO/TS 15066 requires. Every stop shows up in your takt time. Target is the real one from the cell: 75 second takt, 200 units per day.
+
+`Canvas` `2-link inverse kinematics` `FSM` `ISO/TS 15066`
 ---
 
 ### Further Engineering Work
