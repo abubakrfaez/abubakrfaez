@@ -41,17 +41,11 @@ A grey-box twin of a Kinova Gen3 7-axis manipulator. A rigid-body physics model 
 
 <br>
 
-<a href="https://github.com/abubakrfaez/autonomous-sailboat-nav">
-  <img src="./assets/card-sailboat.jpg" alt="Autonomous surface vessel" width="100%">
-</a>
+**[Collaborative Cell Simulator](https://abubakrfaez.github.io/collaborative-cell-sim/)** · Interactive, opens in your browser
 
-**[Autonomous Surface Vessel](https://github.com/abubakrfaez/autonomous-sailboat-nav)** · Aston University
+A live simulation of the UR5e assembly cell I led at Aston, built to make speed and separation monitoring tangible. You play the operator: feed blanks to the conveyor while the robot runs its pick, assemble and outfeed sequence. Enter the reduced-speed zone and the robot slows. Enter the protective stop zone and it halts, as ISO/TS 15066 requires. Every stop shows up in your takt time.
 
-Waypoint guidance for a wind-driven vessel, running entirely on the vehicle with no external compute.
-
-- Architected a non-blocking C++ finite state machine on an Arduino Mega 2560 with GPS, IMU and anemometer sensor fusion
-- Implemented the Jaulin vector field guidance law with automatic tacking, a gesture-based operator interface and a Safe Park failsafe
-- Led the open-water trial programme to autonomous waypoint acquisition within **6.1 m against a 7.0 m requirement**
+Target is the real one from the cell: **75 second takt, 200 units per day.**
 
 `C++` `Arduino` `GPS` `IMU` `Sensor Fusion` `FSM`
 
