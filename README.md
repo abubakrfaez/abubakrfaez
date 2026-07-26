@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="[./assets/banner.svg](https://github.com/abubakrfaez/abubakrfaez/blob/main/assests/banner.svg)" alt="Abubakr Faez, robotics and digital twin engineer" width="100%">
+  <img src="./assets/banner.svg" alt="Abubakr Faez, robotics and digital twin engineer" width="100%">
 </p>
 
 <p align="center">
