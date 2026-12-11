@@ -29,15 +29,33 @@ Underneath that sits shop-floor experience: fault diagnosis across a fleet of ov
   <img src="./assets/card-twin.jpg" alt="Energy-optimal robotics digital twin" width="100%">
 </a>
 
-**[Industrial Digital Twin for Energy Prediction and Decision Support](https://github.com/abubakrfaez/cobot-energy-digital-twin)** · MSc Dissertation, Aston University
+**[Calibrated Grey-Box Digital Twin for Energy-Optimal Trajectory Selection](https://github.com/abubakrfaez/cobot-energy-digital-twin)** · MSc Dissertation, Aston University
 
-A grey-box twin of a Kinova Gen3 7-axis manipulator. A rigid-body physics model provides the mechanical baseline; a neural residual network learns the unmodelled friction and electrical losses on top of it.
+An offline twin of a Kinova Gen3 7-axis manipulator. It predicts the energy of each candidate trajectory from its planned motion and ranks the candidates before anything runs on the arm. Energy is split into a calibrated rigid-body term, a learned residual and an idle term. The code, data and results are open in the repository.
 
 - Engineered the full chain from machine to decision: synchronised sensor acquisition over the vendor API, signal filtering, 52-feature extraction and structured storage
-- Deployed as a decision support engine across 11 production tasks, delivering a measured **13.5 to 19.5 percent energy reduction** with 100 percent ranking accuracy over 63 hardware trials
-- Reached **2.6 to 6.2 percent prediction error from 319 samples**, where purely data-driven methods need on the order of 60,000, by embedding process physics into the model
+- Calibrated the rigid-body model in Pinocchio on dedicated Fourier excitation trajectories, cutting the validation torque error by **58.2 percent**
+- Tested whether each part earns its place: six industrial tasks, two pools of 1,000 candidates per task, and every prediction committed before the 60 selected trajectories ran on the arm
+- The calibrated physics model was the most accurate, at **2.7 and 3.6 percent** mean energy error. The neural residual, trained on 319 measured trajectories, made it worse (3.4 and 6.7 percent): a negative result, reported as such
+- Idle draw was four fifths to nine tenths of consumption, so most of the spread between candidates is cycle time. At fixed cycle time, path geometry alone spans **17.9 percent**
 
 `PyTorch` `Pinocchio` `ROS2` `NumPy` `SciPy` `scikit-learn` `Ubuntu`
+
+<br>
+
+<a href="https://github.com/abubakrfaez/autonomous-sailboat-nav">
+  <img src="./assets/card-sailboat.jpg" alt="Autonomous surface vessel" width="100%">
+</a>
+
+**[Autonomous Surface Vessel](https://github.com/abubakrfaez/autonomous-sailboat-nav)** · Aston University
+
+Waypoint guidance for a wind-driven vessel, running entirely on the vehicle with no external compute.
+
+- Architected a non-blocking C++ finite state machine on an Arduino Mega 2560 with GPS, IMU and anemometer sensor fusion
+- Implemented the Jaulin vector field guidance law with automatic tacking, a gesture-based operator interface and a Safe Park failsafe
+- Led the open-water trial programme to autonomous waypoint acquisition within **6.1 m against a 7.0 m requirement**
+
+`C++` `Arduino` `GPS` `IMU` `Sensor Fusion` `FSM`
 
 <br>
 
@@ -47,7 +65,7 @@ A live simulation of the UR5e assembly cell I led at Aston, built to make speed 
 
 Target is the real one from the cell: **75 second takt, 200 units per day.**
 
-`C++` `Arduino` `GPS` `IMU` `Sensor Fusion` `FSM`
+`HTML` `JavaScript` `Canvas`
 
 ---
 
@@ -95,7 +113,9 @@ Target is the real one from the cell: **75 second takt, 200 units per day.**
 
 ### Background
 
-**MSc Robotics and Autonomous Systems** · Aston University, Birmingham · 2025 to 2026
+**MSc Robotics and Autonomous Systems** · Aston University, Birmingham · 2025 to 2026<br>
+Outstanding Performance Prize, MSc Robotics and Autonomous Systems<br>
+Dissertation: *A Calibrated Grey-Box Offline Digital Twin for Energy-Optimal Trajectory Selection* · Distinction, 71 percent ([code, data and results](https://github.com/abubakrfaez/cobot-energy-digital-twin))
 
 **BSc Electrical and Electronics Engineering** · Gazi University, Ankara · Graduated with Honours
 
@@ -105,7 +125,6 @@ Languages: Arabic (native) · English (professional) · Turkish (professional)
 
 ### Currently
 
-- Completing the MSc dissertation on energy-optimal trajectory planning for industrial manipulators
 - Open to graduate, KTP associate and digital twin engineering roles across the UK
 - Providing independent AI adoption consultancy and training to start-ups and SMEs
 
