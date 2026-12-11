@@ -47,13 +47,13 @@ An offline twin of a Kinova Gen3 7-axis manipulator. It predicts the energy of e
   <img src="./assets/card-sailboat.jpg" alt="Autonomous surface vessel" width="100%">
 </a>
 
-**[Autonomous Surface Vessel](https://github.com/abubakrfaez/autonomous-sailboat-nav)** · Aston University
+**[Autonomous Surface Vessel](https://github.com/abubakrfaez/autonomous-sailboat-nav)** · Team Lead, Aston University
 
 Waypoint guidance for a wind-driven vessel, running entirely on the vehicle with no external compute.
 
-- Architected a non-blocking C++ finite state machine on an Arduino Mega 2560 with GPS, IMU and anemometer sensor fusion
-- Implemented the Jaulin vector field guidance law with automatic tacking, a gesture-based operator interface and a Safe Park failsafe
-- Led the open-water trial programme to autonomous waypoint acquisition within **6.1 m against a 7.0 m requirement**
+- Led a team of six and verified the hardware: Arduino Mega 2560, GPS, IMU, anemometer, servos and radio control
+- Designed and wrote all of the software in C++: a non-blocking finite state machine with sensor fusion, Jaulin vector field guidance with automatic tacking, a gesture-based operator interface and a Safe Park failsafe
+- Designed the tests and ran the tethered canal trials: autonomous waypoint acquisition within **6.1 m against a 7.0 m requirement**
 
 `C++` `Arduino` `GPS` `IMU` `Sensor Fusion` `FSM`
 
