@@ -59,11 +59,15 @@ Waypoint guidance for a wind-driven vessel, running entirely on the vehicle with
 
 <br>
 
+<a href="https://abubakrfaez.github.io/collaborative-cell-sim/">
+  <img src="./assets/card-cell.jpg" alt="Collaborative robot assembly cell" width="100%">
+</a>
+
 **[Collaborative Cell Simulator](https://abubakrfaez.github.io/collaborative-cell-sim/)** · Interactive, opens in your browser
 
-A live simulation of the UR5e assembly cell I led at Aston, built to make speed and separation monitoring tangible. You play the operator: feed blanks to the conveyor while the robot runs its pick, assemble and outfeed sequence. Enter the reduced-speed zone and the robot slows. Enter the protective stop zone and it halts, as ISO/TS 15066 requires. Every stop shows up in your takt time.
+A live simulation of the UR10e assembly cell I led at Aston, built to make speed and separation monitoring tangible. You play the operator: feed blanks to the conveyor while the robot runs its pick, assemble and outfeed sequence. Enter the reduced-speed zone and the robot slows. Enter the protective stop zone and it halts, as ISO/TS 15066 requires. Every stop shows up in your cycle time.
 
-Target is the real one from the cell: **75 second takt, 200 units per day.**
+Target is the real one from the cell: **75 second cycle, 200 units per day.**
 
 `HTML` `JavaScript` `Canvas`
 
@@ -73,7 +77,7 @@ Target is the real one from the cell: **75 second takt, 200 units per day.**
 
 | Project | What I did | Result |
 |---|---|---|
-| **Collaborative Robotic Assembly Cell** <br> *Team Lead, Aston University* | Designed a semi-automated UR5e cell, architected the PLC to robot master and slave control logic, integrated an adaptive gripper, nutrunner and 2D vision system | Validated 75 s cycle time against a 200 units per day target, to ISO/TS 15066 for safe 80 Nm operation alongside an operator |
+| **Collaborative Robotic Assembly Cell** <br> *Team Lead, Aston University* | Designed a semi-automated UR10e cell, architected the PLC to robot master and slave control logic, integrated an adaptive gripper, nutrunner and 2D vision system | Validated 75 s cycle time against a 200 units per day target, to ISO/TS 15066 for safe 80 Nm operation alongside an operator |
 | **EV Battery Thermal Management** <br> *Team Lead, Aston University* | Directed multi-domain electro-thermal simulation in MATLAB and Simscape under 5C fast-charge conditions, designed a hybrid feed-forward and PID coolant control scheme | Reduced peak thermal overshoot by 69.5 percent |
 
 ---
@@ -93,7 +97,7 @@ Target is the real one from the cell: **75 second takt, 200 units per day.**
 <img src="https://img.shields.io/badge/ROS2-1C4A63?style=flat-square&logo=ros&logoColor=EAF4F8&labelColor=06131B">
 <img src="https://img.shields.io/badge/Pinocchio-1C4A63?style=flat-square&labelColor=06131B">
 <img src="https://img.shields.io/badge/Kinova%20Kortex-1C4A63?style=flat-square&labelColor=06131B">
-<img src="https://img.shields.io/badge/UR5e-1C4A63?style=flat-square&labelColor=06131B">
+<img src="https://img.shields.io/badge/UR10e-1C4A63?style=flat-square&labelColor=06131B">
 <img src="https://img.shields.io/badge/Simulink-1C4A63?style=flat-square&logo=simulink&logoColor=EAF4F8&labelColor=06131B">
 <img src="https://img.shields.io/badge/PyTorch-1C4A63?style=flat-square&logo=pytorch&logoColor=EAF4F8&labelColor=06131B">
 <img src="https://img.shields.io/badge/scikit--learn-1C4A63?style=flat-square&logo=scikitlearn&logoColor=EAF4F8&labelColor=06131B">
