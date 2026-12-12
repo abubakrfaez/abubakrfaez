@@ -86,32 +86,15 @@ Target is the real one from the cell: **75 second cycle, 200 units per day.**
 
 **Languages**
 
-<img src="https://img.shields.io/badge/Python-1C4A63?style=flat-square&logo=python&logoColor=EAF4F8&labelColor=06131B">
-<img src="https://img.shields.io/badge/C++-1C4A63?style=flat-square&logo=cplusplus&logoColor=EAF4F8&labelColor=06131B">
-<img src="https://img.shields.io/badge/C-1C4A63?style=flat-square&logo=c&logoColor=EAF4F8&labelColor=06131B">
-<img src="https://img.shields.io/badge/MATLAB-1C4A63?style=flat-square&logo=mathworks&logoColor=EAF4F8&labelColor=06131B">
-<img src="https://img.shields.io/badge/SQL-1C4A63?style=flat-square&logo=postgresql&logoColor=EAF4F8&labelColor=06131B">
+<img src="https://img.shields.io/badge/Python-1C4A63?style=flat-square&logo=python&logoColor=EAF4F8&labelColor=06131B"> <img src="https://img.shields.io/badge/C++-1C4A63?style=flat-square&logo=cplusplus&logoColor=EAF4F8&labelColor=06131B"> <img src="https://img.shields.io/badge/C-1C4A63?style=flat-square&logo=c&logoColor=EAF4F8&labelColor=06131B"> <img src="https://img.shields.io/badge/MATLAB-1C4A63?style=flat-square&logo=mathworks&logoColor=EAF4F8&labelColor=06131B"> <img src="https://img.shields.io/badge/SQL-1C4A63?style=flat-square&logo=postgresql&logoColor=EAF4F8&labelColor=06131B">
 
 **Robotics and Modelling**
 
-<img src="https://img.shields.io/badge/ROS2-1C4A63?style=flat-square&logo=ros&logoColor=EAF4F8&labelColor=06131B">
-<img src="https://img.shields.io/badge/Pinocchio-1C4A63?style=flat-square&labelColor=06131B">
-<img src="https://img.shields.io/badge/Kinova%20Kortex-1C4A63?style=flat-square&labelColor=06131B">
-<img src="https://img.shields.io/badge/UR10e-1C4A63?style=flat-square&labelColor=06131B">
-<img src="https://img.shields.io/badge/Simulink-1C4A63?style=flat-square&logo=simulink&logoColor=EAF4F8&labelColor=06131B">
-<img src="https://img.shields.io/badge/PyTorch-1C4A63?style=flat-square&logo=pytorch&logoColor=EAF4F8&labelColor=06131B">
-<img src="https://img.shields.io/badge/scikit--learn-1C4A63?style=flat-square&logo=scikitlearn&logoColor=EAF4F8&labelColor=06131B">
+<img src="https://img.shields.io/badge/ROS2-1C4A63?style=flat-square&logo=ros&logoColor=EAF4F8&labelColor=06131B"> <img src="https://img.shields.io/badge/Pinocchio-1C4A63?style=flat-square&labelColor=06131B"> <img src="https://img.shields.io/badge/Kinova%20Kortex-1C4A63?style=flat-square&labelColor=06131B"> <img src="https://img.shields.io/badge/UR10e-1C4A63?style=flat-square&labelColor=06131B"> <img src="https://img.shields.io/badge/Simulink-1C4A63?style=flat-square&logo=simulink&logoColor=EAF4F8&labelColor=06131B"> <img src="https://img.shields.io/badge/PyTorch-1C4A63?style=flat-square&logo=pytorch&logoColor=EAF4F8&labelColor=06131B"> <img src="https://img.shields.io/badge/scikit--learn-1C4A63?style=flat-square&logo=scikitlearn&logoColor=EAF4F8&labelColor=06131B">
 
 **Industrial and Embedded**
 
-<img src="https://img.shields.io/badge/PLC%20Control%20Logic-1C4A63?style=flat-square&labelColor=06131B">
-<img src="https://img.shields.io/badge/CNC%20Diagnostics-1C4A63?style=flat-square&labelColor=06131B">
-<img src="https://img.shields.io/badge/ISO%2023247-1C4A63?style=flat-square&labelColor=06131B">
-<img src="https://img.shields.io/badge/ISO%2FTS%2015066-1C4A63?style=flat-square&labelColor=06131B">
-<img src="https://img.shields.io/badge/Arduino-1C4A63?style=flat-square&logo=arduino&logoColor=EAF4F8&labelColor=06131B">
-<img src="https://img.shields.io/badge/I2C%20%2F%20PWM-1C4A63?style=flat-square&labelColor=06131B">
-<img src="https://img.shields.io/badge/Linux-1C4A63?style=flat-square&logo=linux&logoColor=EAF4F8&labelColor=06131B">
-<img src="https://img.shields.io/badge/Git-1C4A63?style=flat-square&logo=git&logoColor=EAF4F8&labelColor=06131B">
+<img src="https://img.shields.io/badge/PLC%20Control%20Logic-1C4A63?style=flat-square&labelColor=06131B"> <img src="https://img.shields.io/badge/CNC%20Diagnostics-1C4A63?style=flat-square&labelColor=06131B"> <img src="https://img.shields.io/badge/ISO%2023247-1C4A63?style=flat-square&labelColor=06131B"> <img src="https://img.shields.io/badge/ISO%2FTS%2015066-1C4A63?style=flat-square&labelColor=06131B"> <img src="https://img.shields.io/badge/Arduino-1C4A63?style=flat-square&logo=arduino&logoColor=EAF4F8&labelColor=06131B"> <img src="https://img.shields.io/badge/I2C%20%2F%20PWM-1C4A63?style=flat-square&labelColor=06131B"> <img src="https://img.shields.io/badge/Linux-1C4A63?style=flat-square&logo=linux&logoColor=EAF4F8&labelColor=06131B"> <img src="https://img.shields.io/badge/Git-1C4A63?style=flat-square&logo=git&logoColor=EAF4F8&labelColor=06131B">
 
 ---
 
