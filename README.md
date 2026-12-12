@@ -98,7 +98,7 @@ Target is the real one from the cell: **75 second cycle, 200 units per day.**
 
 ### Background
 
-**MSc Robotics and Autonomous Systems** · Aston University, Birmingham · 2025 to 2026<br>
+**MSc Robotics and Autonomous Systems** · Distinction · Aston University, Birmingham · 2025 to 2026<br>
 Outstanding Performance Prize, MSc Robotics and Autonomous Systems<br>
 Dissertation: *A Calibrated Grey-Box Offline Digital Twin for Energy-Optimal Trajectory Selection* · Distinction, 71 percent ([code, data and results](https://github.com/abubakrfaez/cobot-energy-digital-twin))
 
