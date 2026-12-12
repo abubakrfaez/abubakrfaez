@@ -69,8 +69,6 @@ A live simulation of the UR10e assembly cell I led at Aston, built to make speed
 
 Target is the real one from the cell: **75 second cycle, 200 units per day.**
 
-`HTML` `JavaScript` `Canvas`
-
 ---
 
 ### Further Engineering Work
